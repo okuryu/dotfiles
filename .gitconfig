@@ -10,7 +10,6 @@
 	pager = delta
 [delta]
 	features = line-numbers
-	dark = true
 	navigate = true
 [gpg]
 	format = ssh
