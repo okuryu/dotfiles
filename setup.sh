@@ -52,9 +52,6 @@ main () {
   echo -e "configuring $HOME/.gitignore_global"
   cp ./.gitignore_global "$HOME/.gitignore_global"
 
-  echo -e "configuring $HOME/.nanorc"
-  cp ./.nanorc "$HOME/.nanorc"
-
   echo -e "✓ Configuration complete"
 }
 
